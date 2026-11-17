@@ -1,0 +1,14 @@
+{
+  "dataset": "hinton",
+  "C": 1.0,
+  "selected_threshold": 0.1,
+  "evaluation": "Pooled five-fold validation predictions",
+  "test_evaluated": false,
+  "validation_metrics": {
+    "filtered_hits_at_1": 0.06741573033707865,
+    "filtered_hits_at_3": 0.15730337078651685,
+    "query_precision": 0.0641279403327596,
+    "query_recall": 0.3132530120481928,
+    "query_f1": 0.10444809541195083
+  }
+}
