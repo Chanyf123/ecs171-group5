@@ -8,7 +8,7 @@ from metrics import evaluate_scores
 project_root = Path(__file__).resolve().parents[1]
 
 
-def predict_logistic_scores(X_train, y_train, X_validation):
+def predict_logistic_scores(X_train, y_train, X_validation, C=1.0):
     scores = np.zeros(
         (len(X_validation), y_train.shape[1]),
         dtype=float,
@@ -25,7 +25,7 @@ def predict_logistic_scores(X_train, y_train, X_validation):
             continue
 
         model = LogisticRegression(
-            C=1.0,
+            C=C,
             solver="liblinear",
             max_iter=2000,
             random_state=42,
