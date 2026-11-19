@@ -1,0 +1,15 @@
+{
+  "dataset": "hinton",
+  "selection_metric": "Mean per-query validation F1",
+  "evaluation": "Pooled five-fold validation predictions",
+  "test_evaluated": false,
+  "selected_configuration": {
+    "C": 10.0,
+    "threshold": 0.05,
+    "filtered_hits_at_1": 0.10112359550561797,
+    "filtered_hits_at_3": 0.21348314606741572,
+    "query_precision": 0.07574105947599924,
+    "query_recall": 0.3614457831325301,
+    "query_f1": 0.12345746622855056
+  }
+}

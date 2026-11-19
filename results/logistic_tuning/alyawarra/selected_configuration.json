@@ -1,0 +1,15 @@
+{
+  "dataset": "alyawarra",
+  "selection_metric": "Mean per-query validation F1",
+  "evaluation": "Pooled five-fold validation predictions",
+  "test_evaluated": false,
+  "selected_configuration": {
+    "C": 1.0,
+    "threshold": 0.05,
+    "filtered_hits_at_1": 0.001995071001056214,
+    "filtered_hits_at_3": 0.014669639713648633,
+    "query_precision": 0.08962108986397142,
+    "query_recall": 0.665404076707869,
+    "query_f1": 0.15090772511178413
+  }
+}
