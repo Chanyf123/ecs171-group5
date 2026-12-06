@@ -8,7 +8,7 @@ This project is inspired by Rumelhart, Hinton & Williams (1986), *Learning repre
 - **RQ2:** How do hidden width and L2 penalty affect accuracy on held-out queries?
 - **RQ3:** Across 20 random seeds, how reliably does training succeed, and does width help?
 
-**Web demo:** [LINK TO GITHUB PAGES DEMO]. The same page is `web/index.html`, which opens offline with a double-click.
+**Web demo:** [Web demo](https://chanyf123.github.io/ecs171-group5/).
 
 ## Results
 
