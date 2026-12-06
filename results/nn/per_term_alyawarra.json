@@ -1,0 +1,146 @@
+{
+  "Term0": {
+    "hits_at_1": 0.6086956521739131,
+    "hits_at_3": 0.6956521739130435,
+    "test_queries": 12,
+    "train_facts": 182
+  },
+  "Term1": {
+    "hits_at_1": 0.8585858585858586,
+    "hits_at_3": 0.9292929292929293,
+    "test_queries": 13,
+    "train_facts": 390
+  },
+  "Term2": {
+    "hits_at_1": 0.47058823529411764,
+    "hits_at_3": 0.47058823529411764,
+    "test_queries": 7,
+    "train_facts": 214
+  },
+  "Term3": {
+    "hits_at_1": 0.25287356321839083,
+    "hits_at_3": 0.27586206896551724,
+    "test_queries": 18,
+    "train_facts": 292
+  },
+  "Term4": {
+    "hits_at_1": 0.4659090909090909,
+    "hits_at_3": 0.7159090909090909,
+    "test_queries": 18,
+    "train_facts": 405
+  },
+  "Term5": {
+    "hits_at_1": 0.8137254901960784,
+    "hits_at_3": 0.9019607843137255,
+    "test_queries": 18,
+    "train_facts": 406
+  },
+  "Term6": {
+    "hits_at_1": 0.8481012658227848,
+    "hits_at_3": 0.9367088607594937,
+    "test_queries": 18,
+    "train_facts": 374
+  },
+  "Term7": {
+    "hits_at_1": 0.5569620253164557,
+    "hits_at_3": 0.6392405063291139,
+    "test_queries": 18,
+    "train_facts": 659
+  },
+  "Term8": {
+    "hits_at_1": 0.5405405405405406,
+    "hits_at_3": 0.7621621621621621,
+    "test_queries": 22,
+    "train_facts": 620
+  },
+  "Term9": {
+    "hits_at_1": 0.6138613861386139,
+    "hits_at_3": 0.801980198019802,
+    "test_queries": 20,
+    "train_facts": 361
+  },
+  "Term10": {
+    "hits_at_1": 0.5151515151515151,
+    "hits_at_3": 0.7878787878787878,
+    "test_queries": 20,
+    "train_facts": 406
+  },
+  "Term11": {
+    "hits_at_1": 0.3313253012048193,
+    "hits_at_3": 0.5843373493975904,
+    "test_queries": 23,
+    "train_facts": 573
+  },
+  "Term12": {
+    "hits_at_1": 0.45054945054945056,
+    "hits_at_3": 0.7252747252747253,
+    "test_queries": 21,
+    "train_facts": 208
+  },
+  "Term13": {
+    "hits_at_1": 0.3235294117647059,
+    "hits_at_3": 0.6764705882352942,
+    "test_queries": 21,
+    "train_facts": 345
+  },
+  "Term14": {
+    "hits_at_1": 0.0,
+    "hits_at_3": 0.0,
+    "test_queries": 2,
+    "train_facts": 40
+  },
+  "Term15": {
+    "hits_at_1": 0.5838150289017341,
+    "hits_at_3": 0.815028901734104,
+    "test_queries": 18,
+    "train_facts": 770
+  },
+  "Term16": {
+    "hits_at_1": 0.5979381443298969,
+    "hits_at_3": 0.7285223367697594,
+    "test_queries": 26,
+    "train_facts": 965
+  },
+  "Term17": {
+    "hits_at_1": 0.2638888888888889,
+    "hits_at_3": 0.5555555555555556,
+    "test_queries": 15,
+    "train_facts": 320
+  },
+  "Term18": {
+    "hits_at_1": 0.5957446808510638,
+    "hits_at_3": 0.7553191489361702,
+    "test_queries": 11,
+    "train_facts": 475
+  },
+  "Term19": {
+    "hits_at_1": 0.0,
+    "hits_at_3": 0.2,
+    "test_queries": 1,
+    "train_facts": 8
+  },
+  "Term20": {
+    "hits_at_1": 0.6976744186046512,
+    "hits_at_3": 0.813953488372093,
+    "test_queries": 8,
+    "train_facts": 229
+  },
+  "Term21": {
+    "hits_at_1": 0.1111111111111111,
+    "hits_at_3": 0.25925925925925924,
+    "test_queries": 7,
+    "train_facts": 115
+  },
+  "Term22": {
+    "hits_at_1": 0.5428571428571428,
+    "hits_at_3": 0.8857142857142857,
+    "test_queries": 10,
+    "train_facts": 158
+  },
+  "Term25": {
+    "hits_at_1": 0.0,
+    "hits_at_3": 0.0,
+    "test_queries": 1,
+    "train_facts": 4
+  }
+}

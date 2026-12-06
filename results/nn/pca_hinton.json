@@ -1,0 +1,10 @@
+{
+  "explained_variance": [
+    0.2858660817146301,
+    0.2620925009250641
+  ],
+  "pc1_corr_nationality": 0.7305968244479277,
+  "pc1_corr_generation": -0.6492252088553978,
+  "pc2_corr_nationality": -0.5378109719536115,
+  "pc2_corr_generation": -0.7010310990211591
+}
