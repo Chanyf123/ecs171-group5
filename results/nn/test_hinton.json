@@ -1,0 +1,161 @@
+{
+  "logistic": {
+    "config": {
+      "C": 10.0,
+      "threshold": 0.05
+    },
+    "runs": [
+      {
+        "filtered_hits_at_1": 0.0,
+        "filtered_hits_at_3": 0.13043478260869565,
+        "query_precision": 0.08718820861678005,
+        "query_recall": 0.38095238095238093,
+        "query_f1": 0.14017384731670446
+      }
+    ],
+    "mean": {
+      "filtered_hits_at_1": 0.0,
+      "filtered_hits_at_3": 0.13043478260869565,
+      "query_precision": 0.08718820861678005,
+      "query_recall": 0.38095238095238093,
+      "query_f1": 0.14017384731670446
+    },
+    "std": {
+      "filtered_hits_at_1": 0.0,
+      "filtered_hits_at_3": 0.0,
+      "query_precision": 0.0,
+      "query_recall": 0.0,
+      "query_f1": 0.0
+    }
+  },
+  "paper_net": {
+    "config": {
+      "width": 12,
+      "l2": 0.0001,
+      "threshold": 0.05
+    },
+    "runs": [
+      {
+        "filtered_hits_at_1": 0.2608695652173913,
+        "filtered_hits_at_3": 0.43478260869565216,
+        "query_precision": 0.1330498866213152,
+        "query_recall": 0.5238095238095238,
+        "query_f1": 0.20793650793650795,
+        "train_loss": 1.8959933519363403
+      },
+      {
+        "filtered_hits_at_1": 0.0,
+        "filtered_hits_at_3": 0.34782608695652173,
+        "query_precision": 0.13412698412698412,
+        "query_recall": 0.6666666666666666,
+        "query_f1": 0.2198515769944342,
+        "train_loss": 2.598860740661621
+      },
+      {
+        "filtered_hits_at_1": 0.08695652173913043,
+        "filtered_hits_at_3": 0.5652173913043478,
+        "query_precision": 0.16876417233560087,
+        "query_recall": 0.7142857142857143,
+        "query_f1": 0.26885865457294034,
+        "train_loss": 2.4965603351593018
+      },
+      {
+        "filtered_hits_at_1": 0.2608695652173913,
+        "filtered_hits_at_3": 0.6086956521739131,
+        "query_precision": 0.26672335600907027,
+        "query_recall": 0.8095238095238095,
+        "query_f1": 0.3814436885865457,
+        "train_loss": 1.9707720279693604
+      },
+      {
+        "filtered_hits_at_1": 0.21739130434782608,
+        "filtered_hits_at_3": 0.391304347826087,
+        "query_precision": 0.17962962962962964,
+        "query_recall": 0.5952380952380952,
+        "query_f1": 0.24308390022675744,
+        "train_loss": 2.477619171142578
+      }
+    ],
+    "mean": {
+      "filtered_hits_at_1": 0.16521739130434782,
+      "filtered_hits_at_3": 0.4695652173913043,
+      "query_precision": 0.17645880574452,
+      "query_recall": 0.661904761904762,
+      "query_f1": 0.2642348656634371,
+      "train_loss": 2.2879611253738403
+    },
+    "std": {
+      "filtered_hits_at_1": 0.10434782608695652,
+      "filtered_hits_at_3": 0.10065945132861066,
+      "query_precision": 0.04877144230545857,
+      "query_recall": 0.09805362039035238,
+      "query_f1": 0.06220294579781446,
+      "train_loss": 0.2933905364390084
+    }
+  },
+  "wide_net": {
+    "config": {
+      "width": 192,
+      "l2": 0.0001,
+      "threshold": 0.15
+    },
+    "runs": [
+      {
+        "filtered_hits_at_1": 0.7391304347826086,
+        "filtered_hits_at_3": 0.8695652173913043,
+        "query_precision": 0.6428571428571429,
+        "query_recall": 0.7142857142857143,
+        "query_f1": 0.6666666666666666,
+        "train_loss": 0.0836898609995842
+      },
+      {
+        "filtered_hits_at_1": 0.6521739130434783,
+        "filtered_hits_at_3": 0.7391304347826086,
+        "query_precision": 0.6428571428571429,
+        "query_recall": 0.6666666666666666,
+        "query_f1": 0.6507936507936508,
+        "train_loss": 0.048476092517375946
+      },
+      {
+        "filtered_hits_at_1": 0.30434782608695654,
+        "filtered_hits_at_3": 0.6521739130434783,
+        "query_precision": 0.38888888888888884,
+        "query_recall": 0.42857142857142855,
+        "query_f1": 0.4,
+        "train_loss": 0.048062894493341446
+      },
+      {
+        "filtered_hits_at_1": 0.782608695652174,
+        "filtered_hits_at_3": 0.9130434782608695,
+        "query_precision": 0.6904761904761905,
+        "query_recall": 0.8095238095238095,
+        "query_f1": 0.7301587301587301,
+        "train_loss": 0.05528213456273079
+      },
+      {
+        "filtered_hits_at_1": 0.7391304347826086,
+        "filtered_hits_at_3": 0.8260869565217391,
+        "query_precision": 0.5952380952380952,
+        "query_recall": 0.6666666666666666,
+        "query_f1": 0.6190476190476191,
+        "train_loss": 0.04816693440079689
+      }
+    ],
+    "mean": {
+      "filtered_hits_at_1": 0.6434782608695653,
+      "filtered_hits_at_3": 0.8,
+      "query_precision": 0.5920634920634921,
+      "query_recall": 0.6571428571428571,
+      "query_f1": 0.6133333333333334,
+      "train_loss": 0.05673558339476585
+    },
+    "std": {
+      "filtered_hits_at_1": 0.17478044558471112,
+      "filtered_hits_at_3": 0.09365504012407831,
+      "query_precision": 0.1059575826557374,
+      "query_recall": 0.12562767579307543,
+      "query_f1": 0.11264071852080776,
+      "train_loss": 0.01375137856813911
+    }
+  }
+}

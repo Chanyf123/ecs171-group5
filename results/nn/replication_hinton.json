@@ -1,0 +1,17 @@
+{
+  "paper_net": {
+    "width": 12,
+    "test_correct": 8,
+    "test_total": 80
+  },
+  "wide_net": {
+    "width": 48,
+    "test_correct": 37,
+    "test_total": 80
+  },
+  "logistic": {
+    "C": 10.0,
+    "test_correct": 0,
+    "test_total": 80
+  }
+}

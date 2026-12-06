@@ -1,0 +1,27 @@
+{
+  "chance": {
+    "nationality": 0.5,
+    "gender": 0.5,
+    "generation": 0.5
+  },
+  "w12_trained": {
+    "nationality": 0.8395833333333333,
+    "gender": 0.3708333333333333,
+    "generation": 0.8375
+  },
+  "w12_untrained": {
+    "nationality": 0.5166666666666666,
+    "gender": 0.4729166666666666,
+    "generation": 0.5
+  },
+  "w48_trained": {
+    "nationality": 0.9979166666666668,
+    "gender": 0.2354166666666667,
+    "generation": 0.8166666666666667
+  },
+  "w48_untrained": {
+    "nationality": 0.5166666666666667,
+    "gender": 0.5083333333333334,
+    "generation": 0.5041666666666667
+  }
+}
